@@ -58,7 +58,7 @@
 
 [Mason Bee](mason-bee)
 
-[Neon Cuckoo Bee](neon Cuckoo-bee)
+[Neon Cuckoo Bee](neon-cuckoo-bee)
 
 [Nomad Bee](nomad-bee)
 
