@@ -1,3 +1,33 @@
-# Hive Bees
+## Hive Bees
+[Iron Bee](iron-bee)
+[Gold Bee](gold-bee)
+[Diamond Bee](diamond-bee)
+[Lapis Bee](lapis-bee)
+[Redstone Bee](redstone-bee)
+[Emerald Bee](emerald-bee)
+[Dye Bee](dye-bee)
+[Lumber Bee](lumber-bee)
 
-# Solitary Bees
+## Wild Bees
+[Glowing Bee](glowing-bee)
+[Crystalline Bee](crystalline-bee)
+[Magmatic Bee](magmatic-bee)
+[Slimy Bee](slimy-bee)
+[Ender Bee](ender-bee)
+[Skeletal Bee](skeletal-bee)
+[ZomBee](zombee)
+
+## Solitary Bees
+[Ashy Mining Bee](ashy-mining-bee)
+[Blue Banded Bee](blue-banded-bee)
+[Carpenter Bee (Green)](green-carpenter-bee)
+[Carpenter Bee (Yellow-Black)](yellow-black-carpenter-bee)
+[Chocolate Mining Bee](chocolate-mining-bee)
+[Digger Bee](digger-bee)
+[Leafcutter Bee](leafcutter-bee)
+[Mason Bee](mason-bee)
+[Neon Cuckoo Bee](neon Cuckoo-bee)
+[Nomad Bee](nomad-bee)
+[Reed Bee](reed-bee)
+[Resin Bee](resin-bee)
+[Sweaty Bee](sweaty-bee)
