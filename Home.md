@@ -1,2 +1,5 @@
-Welcome to the productive-bees wiki!
 [Bees](bees)
+
+[Blocks](blocks)
+
+[Items](items)
