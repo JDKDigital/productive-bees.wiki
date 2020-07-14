@@ -2,4 +2,4 @@
 
 [Honey Treat](honey-treat)
 
-[Bottle of Bee Material](gene-bottle)
+[Squashed Bee Material](squashed-bee-material)
