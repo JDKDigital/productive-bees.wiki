@@ -2,6 +2,6 @@
 
 [Honey Treat](honey-treat)
 
-[Combs](combs)
+[Combs](comb)
 
 [Squashed Bee Material](squashed-bee-material)
