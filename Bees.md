@@ -24,6 +24,8 @@
 [Withered Bee](withered-bee)
 
 ## Wild Bees
+Wild bees can be found living in nests, but will also move in to a hive.
+
 [Glowing Bee](glowing-bee)
 
 [Crystalline Bee](crystalline-bee)
@@ -42,6 +44,8 @@
 
 
 ## Solitary Bees
+Solitary bees will only live in nests.
+
 [Ashy Mining Bee](ashy-mining-bee)
 
 [Blue Banded Bee](blue-banded-bee)
